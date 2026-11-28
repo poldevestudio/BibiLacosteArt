@@ -169,7 +169,7 @@ const artworks = [
     "image": "assets/artworks/1883.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-17",
@@ -180,7 +180,7 @@ const artworks = [
     "image": "assets/artworks/ancellotta.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-18",
@@ -191,7 +191,7 @@ const artworks = [
     "image": "assets/artworks/arroceras.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-19",
@@ -202,7 +202,7 @@ const artworks = [
     "image": "assets/artworks/caminos_y_vidas.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-20",
@@ -213,7 +213,7 @@ const artworks = [
     "image": "assets/artworks/cepas.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-21",
@@ -224,7 +224,7 @@ const artworks = [
     "image": "assets/artworks/comienzos.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-22",
@@ -235,7 +235,7 @@ const artworks = [
     "image": "assets/artworks/citricos.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-23",
@@ -246,7 +246,7 @@ const artworks = [
     "image": "assets/artworks/dos_continentes.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 50
   },
   {
     "id": "art-24",
@@ -257,7 +257,7 @@ const artworks = [
     "image": "assets/artworks/escobajo_y_rosas.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 50
   },
   {
     "id": "art-25",
@@ -268,7 +268,7 @@ const artworks = [
     "image": "assets/artworks/frutos_del_delta.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-26",
