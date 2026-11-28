@@ -15,7 +15,7 @@ const artworks = [
     "image": "assets/artworks/solapado_1.webp",
     "available": true,
     "category": "acrilico",
-    "price": 100
+    "price": 15
   },
   {
     "id": "art-2",
@@ -101,7 +101,7 @@ const artworks = [
     "dimensions": "50 × 35 cm",
     "year": "2024",
     "image": "assets/artworks/sobriedad_9.webp",
-    "available": true,
+    "available": false,
     "category": "acrilico",
     "price": 0
   },
@@ -114,7 +114,7 @@ const artworks = [
     "image": "assets/artworks/reunidos_10.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 50
   },
   {
     "id": "art-11",
