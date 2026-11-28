@@ -15,7 +15,7 @@ const artworks = [
     "image": "assets/artworks/solapado_1.webp",
     "available": true,
     "category": "acrilico",
-    "price": 15
+    "price": 100
   },
   {
     "id": "art-2",
@@ -26,7 +26,7 @@ const artworks = [
     "image": "assets/artworks/maracuy__2.webp",
     "available": true,
     "category": "acrilico",
-    "price": 0
+    "price": 100
   },
   {
     "id": "art-3",
@@ -37,7 +37,7 @@ const artworks = [
     "image": "assets/artworks/cancelado_3.webp",
     "available": true,
     "category": "mixta",
-    "price": 50
+    "price": 200
   },
   {
     "id": "art-4",
@@ -48,7 +48,7 @@ const artworks = [
     "image": "assets/artworks/verano_4.webp",
     "available": true,
     "category": "acrilico",
-    "price": 0
+    "price": 50
   },
   {
     "id": "art-5",
@@ -59,12 +59,12 @@ const artworks = [
     "image": "assets/artworks/oto_o_5.webp",
     "available": true,
     "category": "acrilico",
-    "price": 0
+    "price": 50
   },
   {
     "id": "art-6",
     "title": "Chocolat d'Or",
-    "technique": "Técnica mixta & pan de oro",
+    "technique": "Técnica mixta",
     "dimensions": "40 × 30 cm",
     "year": "2025",
     "image": "assets/artworks/chocolat_d_or_6.webp",
@@ -106,20 +106,9 @@ const artworks = [
     "price": 0
   },
   {
-    "id": "art-10",
-    "title": "Reunidos",
-    "technique": "Collage textil & óleo",
-    "dimensions": "40 × 30 cm",
-    "year": "2025",
-    "image": "assets/artworks/reunidos_10.webp",
-    "available": true,
-    "category": "mixta",
-    "price": 50
-  },
-  {
     "id": "art-11",
     "title": "Aquiles",
-    "technique": "Acrílico sobre lienzo",
+    "technique": "Acrílico sobre paspartú",
     "dimensions": "60 × 50 cm",
     "year": "2025",
     "image": "assets/artworks/aquiles_11.webp",
@@ -130,13 +119,13 @@ const artworks = [
   {
     "id": "art-12",
     "title": "Disgregado",
-    "technique": "Técnica mixta & papel desgarrado",
+    "technique": "Técnica mixta & paspartú",
     "dimensions": "70 × 50 cm",
     "year": "2025",
     "image": "assets/artworks/disgregado_12.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 50
   },
   {
     "id": "art-13",
@@ -146,8 +135,8 @@ const artworks = [
     "year": "2024",
     "image": "assets/artworks/san_colombano_13.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 50
   },
   {
     "id": "art-14",
@@ -158,7 +147,7 @@ const artworks = [
     "image": "assets/artworks/sue_os_14.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 50
   },
   {
     "id": "art-15",
@@ -185,12 +174,12 @@ const artworks = [
   {
     "id": "art-17",
     "title": "Ancellotta",
-    "technique": "",
+    "technique": "acrílico& técnica mixta",
     "dimensions": "",
     "year": "",
     "image": "assets/artworks/ancellotta.webp",
     "available": true,
-    "category": "acrilico",
+    "category": "mixta",
     "price": 0
   },
   {
