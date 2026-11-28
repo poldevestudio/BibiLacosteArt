@@ -37,7 +37,7 @@ const artworks = [
     "image": "assets/artworks/cancelado_3.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 50
   },
   {
     "id": "art-4",
