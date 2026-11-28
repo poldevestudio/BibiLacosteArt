@@ -273,7 +273,7 @@ const artworks = [
   {
     "id": "art-26",
     "title": "Luna de Siembra",
-    "technique": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
     "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/luna_de_siembra.webp",
@@ -284,7 +284,7 @@ const artworks = [
   {
     "id": "art-27",
     "title": "Mandatos",
-    "technique": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
     "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/mandatos.webp",
@@ -295,7 +295,7 @@ const artworks = [
   {
     "id": "art-28",
     "title": "Olivares",
-    "technique": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
     "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/olivares.webp",
@@ -306,7 +306,7 @@ const artworks = [
   {
     "id": "art-29",
     "title": "Puro",
-    "technique": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
     "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/puro.webp",
