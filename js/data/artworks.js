@@ -31,7 +31,7 @@ const artworks = [
   {
     "id": "art-3",
     "title": "Cancelando",
-    "technique": "Acrílico, papeles sobre paspartú",
+    "technique": "Acrílico, papeles,  paspartú",
     "dimensions": "70 × 50 cm",
     "year": "2025",
     "image": "assets/artworks/cancelado_3.webp",
@@ -64,7 +64,7 @@ const artworks = [
   {
     "id": "art-6",
     "title": "Chocolat d'Or",
-    "technique": "Técnica mixta",
+    "technique": "Acrilico, acuarela, papeles, paspartú",
     "dimensions": "40 × 30 cm",
     "year": "2025",
     "image": "assets/artworks/chocolat_d_or_6.webp",
@@ -86,7 +86,7 @@ const artworks = [
   {
     "id": "art-8",
     "title": "Araucaria",
-    "technique": "Acrílico, papeles sobre paspartú",
+    "technique": "Acrílico, papeles, paspartú",
     "dimensions": "70 × 50 cm",
     "year": "2024",
     "image": "assets/artworks/araucaria_8.webp",
@@ -97,7 +97,7 @@ const artworks = [
   {
     "id": "art-9",
     "title": "Sobriedad",
-    "technique": "Acrílico & técnica mixta",
+    "technique": "Acrílico,papeles, paspartú",
     "dimensions": "50 × 35 cm",
     "year": "2024",
     "image": "assets/artworks/sobriedad_9.webp",
@@ -108,7 +108,7 @@ const artworks = [
   {
     "id": "art-11",
     "title": "Aquiles",
-    "technique": "Acrílico, papeles sobre paspartú",
+    "technique": "Acrílico, papeles, paspartú",
     "dimensions": "50x35 cm",
     "year": "2025",
     "image": "assets/artworks/aquiles_11.webp",
@@ -119,7 +119,7 @@ const artworks = [
   {
     "id": "art-12",
     "title": "Disgregado",
-    "technique": "Técnica mixta & paspartú",
+    "technique": "Acriílico, papeles, paspartú",
     "dimensions": "70 × 50 cm",
     "year": "2025",
     "image": "assets/artworks/disgregado_12.webp",
@@ -130,7 +130,7 @@ const artworks = [
   {
     "id": "art-13",
     "title": "San Colombano",
-    "technique": "Acrílico & sedimentos minerales",
+    "technique": "Acrílico,papeles,paspartú",
     "dimensions": "50 x 35 cm",
     "year": "2024",
     "image": "assets/artworks/san_colombano_13.webp",
