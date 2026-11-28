@@ -328,7 +328,7 @@ const artworks = [
   {
     "id": "art-31",
     "title": "Semillas 2/6",
-    "technique": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
     "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/semillas_2_6.webp",
@@ -339,7 +339,7 @@ const artworks = [
   {
     "id": "art-32",
     "title": "Semillas 3/6",
-    "technique": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
     "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/semillas_3_6.webp",
@@ -350,7 +350,7 @@ const artworks = [
   {
     "id": "art-33",
     "title": "Semillas 4/6",
-    "technique": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
     "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/semillas_4_6.webp",
@@ -361,7 +361,7 @@ const artworks = [
   {
     "id": "art-34",
     "title": "Semillas 5/6",
-    "technique": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
     "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/semillas_5_6.webp",
@@ -372,7 +372,7 @@ const artworks = [
   {
     "id": "art-35",
     "title": "Semillas 6/6",
-    "technique": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
     "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/semillas_6_6.webp",
@@ -383,7 +383,7 @@ const artworks = [
   {
     "id": "art-36",
     "title": "Taipas",
-    "technique": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
     "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/taipas.webp",
