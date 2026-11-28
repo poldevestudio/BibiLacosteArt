@@ -70,7 +70,7 @@ const artworks = [
     "image": "assets/artworks/chocolat_d_or_6.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 50
   },
   {
     "id": "art-7",
@@ -79,7 +79,7 @@ const artworks = [
     "dimensions": "70 × 50 cm",
     "year": "2024",
     "image": "assets/artworks/el_inicio_7.webp",
-    "available": true,
+    "available": false,
     "category": "mixta",
     "price": 0
   },
@@ -92,7 +92,7 @@ const artworks = [
     "image": "assets/artworks/araucaria_8.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 50
   },
   {
     "id": "art-9",
@@ -213,7 +213,7 @@ const artworks = [
     "image": "assets/artworks/cepas.webp",
     "available": true,
     "category": "mixta",
-    "price": 79
+    "price": 80
   },
   {
     "id": "art-21",
@@ -257,7 +257,7 @@ const artworks = [
     "image": "assets/artworks/escobajo_y_rosas.webp",
     "available": true,
     "category": "mixta",
-    "price": 50
+    "price": 60
   },
   {
     "id": "art-25",
