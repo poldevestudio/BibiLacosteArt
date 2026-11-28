@@ -213,7 +213,7 @@ const artworks = [
     "image": "assets/artworks/cepas.webp",
     "available": true,
     "category": "mixta",
-    "price": 70
+    "price": 79
   },
   {
     "id": "art-21",
@@ -279,7 +279,7 @@ const artworks = [
     "image": "assets/artworks/luna_de_siembra.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-27",
@@ -290,7 +290,7 @@ const artworks = [
     "image": "assets/artworks/mandatos.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-28",
@@ -301,7 +301,7 @@ const artworks = [
     "image": "assets/artworks/olivares.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-29",
@@ -312,7 +312,7 @@ const artworks = [
     "image": "assets/artworks/puro.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 80
   },
   {
     "id": "art-30",
@@ -323,7 +323,7 @@ const artworks = [
     "image": "assets/artworks/semillas_1_6.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-31",
@@ -334,7 +334,7 @@ const artworks = [
     "image": "assets/artworks/semillas_2_6.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-32",
@@ -345,7 +345,7 @@ const artworks = [
     "image": "assets/artworks/semillas_3_6.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-33",
@@ -356,7 +356,7 @@ const artworks = [
     "image": "assets/artworks/semillas_4_6.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-34",
@@ -367,7 +367,7 @@ const artworks = [
     "image": "assets/artworks/semillas_5_6.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-35",
@@ -378,7 +378,7 @@ const artworks = [
     "image": "assets/artworks/semillas_6_6.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   },
   {
     "id": "art-36",
@@ -389,7 +389,7 @@ const artworks = [
     "image": "assets/artworks/taipas.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 70
   }
 ];
 
