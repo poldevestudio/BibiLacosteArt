@@ -75,12 +75,13 @@
 
     // 4. Actualizar etiquetas de todos los selectores en la página
     document.querySelectorAll('.lang-selector-btn').forEach(btn => {
-      const shortLabel = btn.querySelector('.lang-short-code');
-      if (shortLabel) {
-        shortLabel.innerText = LANGUAGES[lang].short;
+      const flagIcon = btn.querySelector('.lang-flag-icon');
+      if (flagIcon) {
+        flagIcon.innerText = LANGUAGES[lang].flag;
       } else {
-        btn.innerHTML = `<span class="lang-globe-icon">🌐</span> <span class="lang-short-code">${LANGUAGES[lang].short}</span> <span class="lang-arrow-icon">▾</span>`;
+        btn.innerHTML = `<span class="lang-flag-icon">${LANGUAGES[lang].flag}</span> <span class="lang-arrow-icon">▾</span>`;
       }
+      btn.title = `Cambiar idioma (${LANGUAGES[lang].label})`;
     });
 
     // 5. Actualizar clase activa en todos los menús desplegables
@@ -105,7 +106,8 @@
 
   // Generador de HTML para el componente desplegable de idioma
   function createLanguageDropdownMarkup() {
-    const currentShort = LANGUAGES[currentLang] ? LANGUAGES[currentLang].short : 'ES';
+    const currentFlag = LANGUAGES[currentLang] ? LANGUAGES[currentLang].flag : '🇪🇸';
+    const currentLabel = LANGUAGES[currentLang] ? LANGUAGES[currentLang].label : 'Español';
     
     let optionsHtml = '';
     Object.keys(LANGUAGES).forEach(code => {
@@ -124,9 +126,8 @@
 
     return `
       <div class="lang-dropdown-wrapper" role="region" aria-label="Selector de idioma">
-        <button type="button" class="lang-selector-btn" aria-haspopup="listbox" aria-expanded="false" title="Cambiar idioma / Change language">
-          <span class="lang-globe-icon">🌐</span>
-          <span class="lang-short-code">${currentShort}</span>
+        <button type="button" class="lang-selector-btn" aria-haspopup="listbox" aria-expanded="false" title="Cambiar idioma (${currentLabel})">
+          <span class="lang-flag-icon">${currentFlag}</span>
           <span class="lang-arrow-icon">▾</span>
         </button>
         <div class="lang-dropdown-menu" role="listbox">
