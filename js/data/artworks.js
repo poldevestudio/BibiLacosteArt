@@ -9,7 +9,7 @@ const artworks = [
   {
     "id": "art-1",
     "title": "Solapado",
-    "technique": "Acrílico & Técnica Mixta",
+    "technique": "Acrílico, acuarelas",
     "dimensions": "70 × 50 cm",
     "year": "2025",
     "image": "assets/artworks/solapado_1.webp",
@@ -26,18 +26,18 @@ const artworks = [
     "image": "assets/artworks/maracuy__2.webp",
     "available": true,
     "category": "acrilico",
-    "price": 0
+    "price": 100
   },
   {
     "id": "art-3",
     "title": "Cancelando",
-    "technique": "Técnica mixta y collage",
+    "technique": "Acrílico, papeles,  paspartú",
     "dimensions": "70 × 50 cm",
     "year": "2025",
     "image": "assets/artworks/cancelado_3.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 200
   },
   {
     "id": "art-4",
@@ -48,359 +48,348 @@ const artworks = [
     "image": "assets/artworks/verano_4.webp",
     "available": true,
     "category": "acrilico",
-    "price": 0
+    "price": 50
   },
   {
     "id": "art-5",
     "title": "Otoño",
-    "technique": "Acrílico",
+    "technique": "Acrílico, papeles sobre paspartú",
     "dimensions": "50 × 35 cm",
     "year": "2025",
     "image": "assets/artworks/oto_o_5.webp",
     "available": true,
     "category": "acrilico",
-    "price": 0
+    "price": 50
   },
   {
     "id": "art-6",
     "title": "Chocolat d'Or",
-    "technique": "Técnica mixta & pan de oro",
+    "technique": "Acrilico, acuarela, papeles, paspartú",
     "dimensions": "40 × 30 cm",
     "year": "2025",
     "image": "assets/artworks/chocolat_d_or_6.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 50
   },
   {
     "id": "art-7",
     "title": "El Inicio",
-    "technique": "Técnica mixta & grafismos",
+    "technique": "Acrílico, papeles sobre paspartú",
     "dimensions": "70 × 50 cm",
     "year": "2024",
     "image": "assets/artworks/el_inicio_7.webp",
-    "available": true,
+    "available": false,
     "category": "mixta",
     "price": 0
   },
   {
     "id": "art-8",
     "title": "Araucaria",
-    "technique": "Acrílico & fibras de lino",
+    "technique": "Acrílico, papeles, paspartú",
     "dimensions": "70 × 50 cm",
     "year": "2024",
     "image": "assets/artworks/araucaria_8.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 50
   },
   {
     "id": "art-9",
     "title": "Sobriedad",
-    "technique": "Acrílico & técnica mixta",
+    "technique": "Acrílico,papeles, paspartú",
     "dimensions": "50 × 35 cm",
     "year": "2024",
     "image": "assets/artworks/sobriedad_9.webp",
-    "available": true,
+    "available": false,
     "category": "acrilico",
-    "price": 0
-  },
-  {
-    "id": "art-10",
-    "title": "Reunidos",
-    "technique": "Collage textil & óleo",
-    "dimensions": "40 × 30 cm",
-    "year": "2025",
-    "image": "assets/artworks/reunidos_10.webp",
-    "available": true,
-    "category": "mixta",
     "price": 0
   },
   {
     "id": "art-11",
     "title": "Aquiles",
-    "technique": "Acrílico sobre lienzo",
-    "dimensions": "60 × 50 cm",
+    "technique": "Acrílico, papeles, paspartú",
+    "dimensions": "50x35 cm",
     "year": "2025",
     "image": "assets/artworks/aquiles_11.webp",
     "available": false,
-    "category": "acrilico",
+    "category": "mixta",
     "price": 0
   },
   {
     "id": "art-12",
     "title": "Disgregado",
-    "technique": "Técnica mixta & papel desgarrado",
+    "technique": "Acriílico, papeles, paspartú",
     "dimensions": "70 × 50 cm",
     "year": "2025",
     "image": "assets/artworks/disgregado_12.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 50
   },
   {
     "id": "art-13",
     "title": "San Colombano",
-    "technique": "Acrílico & sedimentos minerales",
-    "dimensions": "60 × 40 cm",
+    "technique": "Acrílico,papeles,paspartú",
+    "dimensions": "50 x 35 cm",
     "year": "2024",
     "image": "assets/artworks/san_colombano_13.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 50
   },
   {
     "id": "art-14",
     "title": "Sueños",
-    "technique": "Técnica mixta sobre papel",
+    "technique": "Acrílico, papeles sobre paspartú",
     "dimensions": "50 × 35 cm",
     "year": "2025",
     "image": "assets/artworks/sue_os_14.webp",
     "available": true,
     "category": "mixta",
-    "price": 0
+    "price": 50
   },
   {
     "id": "art-15",
     "title": "Virapitá",
-    "technique": "Acrílico & textura matérica",
-    "dimensions": "70 × 50 cm",
+    "technique": "Acrílico, tinta, papeles sobre paspartú",
+    "dimensions": "50 x 35 cm",
     "year": "2025",
     "image": "assets/artworks/virapit__15.webp",
     "available": false,
-    "category": "acrilico",
+    "category": "mixta",
     "price": 0
   },
   {
     "id": "art-16",
     "title": "1883",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50x35 cm",
     "year": "",
     "image": "assets/artworks/1883.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   },
   {
     "id": "art-17",
     "title": "Ancellotta",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/ancellotta.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   },
   {
     "id": "art-18",
     "title": "Arroceras",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/arroceras.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   },
   {
     "id": "art-19",
     "title": "Caminos y Vidas",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/caminos_y_vidas.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   },
   {
     "id": "art-20",
     "title": "Cepas",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/cepas.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 80
   },
   {
     "id": "art-21",
     "title": "Comienzos",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/comienzos.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   },
   {
     "id": "art-22",
     "title": "Cítricos",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/citricos.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   },
   {
     "id": "art-23",
     "title": "Dos Continentes",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/dos_continentes.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 50
   },
   {
     "id": "art-24",
     "title": "Escobajo y Rosas",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/escobajo_y_rosas.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 60
   },
   {
     "id": "art-25",
     "title": "Frutos del Delta",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/frutos_del_delta.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   },
   {
     "id": "art-26",
     "title": "Luna de Siembra",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/luna_de_siembra.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   },
   {
     "id": "art-27",
     "title": "Mandatos",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/mandatos.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   },
   {
     "id": "art-28",
     "title": "Olivares",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/olivares.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   },
   {
     "id": "art-29",
     "title": "Puro",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/puro.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 80
   },
   {
     "id": "art-30",
     "title": "Semillas 1/6",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/semillas_1_6.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   },
   {
     "id": "art-31",
     "title": "Semillas 2/6",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/semillas_2_6.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   },
   {
     "id": "art-32",
     "title": "Semillas 3/6",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/semillas_3_6.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   },
   {
     "id": "art-33",
     "title": "Semillas 4/6",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/semillas_4_6.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   },
   {
     "id": "art-34",
     "title": "Semillas 5/6",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/semillas_5_6.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   },
   {
     "id": "art-35",
     "title": "Semillas 6/6",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/semillas_6_6.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   },
   {
     "id": "art-36",
     "title": "Taipas",
-    "technique": "",
-    "dimensions": "",
+    "technique": "Acrílico, papeles sobre papel 350 g",
+    "dimensions": "50 x 35 cm",
     "year": "",
     "image": "assets/artworks/taipas.webp",
     "available": true,
-    "category": "acrilico",
-    "price": 0
+    "category": "mixta",
+    "price": 70
   }
 ];
 
