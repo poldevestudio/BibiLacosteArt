@@ -91,7 +91,7 @@ const translations = {
       },
       sancolombano: {
         title: "San Colombano",
-        quote: "Sedimentos minerales y silencio del río que evocan el origen."
+        quote: "Un regreso a las raíces, donde la historia se vuelve paisaje y herencia."
       },
       araucaria: {
         title: "Araucaria",
@@ -115,10 +115,10 @@ const translations = {
       quote: "“Para mí, el papel no es un mero soporte: es el cuerpo vivo de la memoria que resiste al olvido.”",
       pillar1Title: "Materia & Textura",
       pillar1Desc: "Papel de algodón artesanal, fibras de lino, gasas quirúrgicas y pulpa reciclada elaborada en su taller.",
-      pillar2Title: "Estratigrafía",
-      pillar2Desc: "Capas superpuestas de acrílico, pigmentos terrosos, veladuras y óleos minerales de formulación propia.",
+      pillar2Title: "Proceso Matérico",
+      pillar2Desc: "Diálogo entre pintura acrílica y fragmentos de papel reutilizado.",
       pillar3Title: "Memoria Viva",
-      pillar3Desc: "Recortes de correspondencia, estampillas de ultramar y huellas del litoral que resignifican el desarraigo."
+      pillar3Desc: "Series construidas a partir de recortes de correspondencia, estampillas, papeles recuperados y de confección propia. Fragmentos con historia que dialogan entre sí para resignificar el pasado en cada obra."
     },
     statement: {
       tag: "• STATEMENT •",
@@ -186,7 +186,7 @@ const translations = {
       modalAuthenticityValue: "Certificado de autor firmado por Bibi Lacoste",
       modalPrice: "Valor:",
       modalDesc: "Obra original realizada a mano con capas superpuestas de materia, grafismos y recortes de archivo. Lista para montaje.",
-      modalInquire: "Consultar por esta obra vía WhatsApp"
+      modalInquire: "Consultar"
     }
   },
 
@@ -275,7 +275,7 @@ const translations = {
       },
       sancolombano: {
         title: "San Colombano",
-        quote: "Mineral sediments and river silence summoning ancestral roots."
+        quote: "A return to roots, where history becomes landscape and heritage."
       },
       araucaria: {
         title: "Araucaria",
@@ -299,10 +299,10 @@ const translations = {
       quote: "“To me, paper is never a mere ground: it is the living body of memory withstanding oblivion.”",
       pillar1Title: "Matter & Texture",
       pillar1Desc: "Handmade cotton paper, flax fibers, surgical gauze, and studio-recycled botanical pulp.",
-      pillar2Title: "Stratigraphy",
-      pillar2Desc: "Superimposed strata of acrylic, earthen pigments, glazes, and custom-formulated mineral oils.",
+      pillar2Title: "Material Process",
+      pillar2Desc: "Dialogue between acrylic painting and repurposed paper fragments.",
       pillar3Title: "Living Memory",
-      pillar3Desc: "Postal fragments, overseas stamps, and riverine traces that recontextualize displacement."
+      pillar3Desc: "Series constructed from correspondence clippings, stamps, reclaimed and self-crafted papers. Fragments with history conversing to recontextualize the past in every work."
     },
     statement: {
       tag: "• ARTIST STATEMENT •",
@@ -370,7 +370,7 @@ const translations = {
       modalAuthenticityValue: "Certificate of authorship signed by Bibi Lacoste",
       modalPrice: "Price:",
       modalDesc: "Original handmade artwork with layered matter, calligraphic graphisms, and archival fragments. Ready to hang.",
-      modalInquire: "Inquire about this artwork via WhatsApp"
+      modalInquire: "Inquire"
     }
   },
 
@@ -459,7 +459,7 @@ const translations = {
       },
       sancolombano: {
         title: "San Colombano",
-        quote: "Sedimenti minerali e silenzio del fiume che evocano l'origine ancestrale."
+        quote: "Un ritorno alle radici, dove la storia si fa paesaggio ed eredità."
       },
       araucaria: {
         title: "Araucaria",
@@ -483,10 +483,10 @@ const translations = {
       quote: "“Per me la carta non è un mero supporto: è il corpo vivo della memoria che resiste all'oblio.”",
       pillar1Title: "Materia & Texture",
       pillar1Desc: "Carta di cotone fatta a mano, fibre di lino, garze chirurgiche e polpa vegetale riciclata in bottega.",
-      pillar2Title: "Stratigrafia",
-      pillar2Desc: "Strati sovrapposti di acrilico, pigmenti terrosi, velature e oli minerali di propria formulazione.",
+      pillar2Title: "Processo Materico",
+      pillar2Desc: "Dialogo tra pittura acrilica e frammenti di carta riutilizzata.",
       pillar3Title: "Memoria Viva",
-      pillar3Desc: "Frammenti postali, francobolli d'oltremare e tracce del litorale che risignificano lo sradicamento."
+      pillar3Desc: "Serie costruite a partire da ritagli di corrispondenza, francobolli, carte recuperate e di produzione propria. Frammenti con una storia che dialogano tra loro per risignificare il passato in ogni opera."
     },
     statement: {
       tag: "• STATEMENT DELL'ARTISTA •",
@@ -554,7 +554,7 @@ const translations = {
       modalAuthenticityValue: "Certificato di autenticità firmato da Bibi Lacoste",
       modalPrice: "Prezzo:",
       modalDesc: "Opera originale realizzata a mano con strati sovrapposti di materia, grafismi e ritagli d'archivio. Pronta per l'esposizione.",
-      modalInquire: "Richiedi informazioni su WhatsApp"
+      modalInquire: "Consulta"
     }
   },
 
@@ -643,7 +643,7 @@ const translations = {
       },
       sancolombano: {
         title: "San Colombano",
-        quote: "Sédiments minéraux et silence du fleuve évoquant les origines ancestrales."
+        quote: "Un retour aux racines, où l'histoire devient paysage et héritage."
       },
       araucaria: {
         title: "Araucaria",
@@ -667,10 +667,10 @@ const translations = {
       quote: "« Pour moi, le papier n'est jamais un simple support : c'est le corps vibrant de la mémoire qui résiste à l'oubli. »",
       pillar1Title: "Matière & Texture",
       pillar1Desc: "Papier coton artisanal, fibres de lin, gazes chirurgicales et pulpe recyclée à l'atelier.",
-      pillar2Title: "Stratigraphie",
-      pillar2Desc: "Strates superposées d'acrylique, pigments terreux, glacis et huiles minérales personnalisées.",
+      pillar2Title: "Processus Matiériste",
+      pillar2Desc: "Dialogue entre peinture acrylique et fragments de papier réutilisé.",
       pillar3Title: "Mémoire Vivante",
-      pillar3Desc: "Fragments de correspondances, timbres d'outre-mer et empreintes fluviales transcendant l'exil."
+      pillar3Desc: "Séries conçues à partir de fragments de correspondance, timbres, papiers récupérés et de fabrication artisanale. Des fragments chargés d'histoire qui dialoguent pour redonner sens au passé dans chaque œuvre."
     },
     statement: {
       tag: "• DÉMARCHE ARTISTIQUE •",
@@ -738,7 +738,7 @@ const translations = {
       modalAuthenticityValue: "Certificat d'auteur signé par Bibi Lacoste",
       modalPrice: "Prix :",
       modalDesc: "Œuvre originale façonnée à la main, alliant strates de matière, graphismes et fragments d'archives. Prête pour accrochage.",
-      modalInquire: "Demander des informations sur WhatsApp"
+      modalInquire: "Consulter"
     }
   },
 
@@ -827,7 +827,7 @@ const translations = {
       },
       sancolombano: {
         title: "San Colombano",
-        quote: "Sedimentos minerais e o silêncio do rio que evocam a origem ancestral."
+        quote: "Um retorno às raízes, onde a história se torna paisagem e herança."
       },
       araucaria: {
         title: "Araucaria",
@@ -851,10 +851,10 @@ const translations = {
       quote: "“Para mim, o papel não é um mero suporte: é o corpo vivo da memória que resiste ao esquecimento.”",
       pillar1Title: "Matéria & Textura",
       pillar1Desc: "Papel de algodão artesanal, fibras de linho, gazes cirúrgicas e polpa reciclada no ateliê.",
-      pillar2Title: "Estratigrafia",
-      pillar2Desc: "Camadas sobrepostas de acrílico, pigmentos terrosos, velaturas e óleos minerais de fórmula própria.",
+      pillar2Title: "Processo Matérico",
+      pillar2Desc: "Diálogo entre pintura acrílica e fragmentos de papel reutilizado.",
       pillar3Title: "Memória Viva",
-      pillar3Desc: "Recortes postais, selos de além-mar e vestígios ribeirinhos ressignificando o desenraizamento."
+      pillar3Desc: "Séries construídas a partir de recortes de correspondência, selos, papéis recuperados e de confecção própria. Fragmentos com história que dialogam entre si para ressignificar o passado em cada obra."
     },
     statement: {
       tag: "• STATEMENT DA ARTISTA •",
@@ -922,7 +922,7 @@ const translations = {
       modalAuthenticityValue: "Certificado de autoria assinado por Bibi Lacoste",
       modalPrice: "Preço:",
       modalDesc: "Obra original feita à mão com camadas sobrepostas de matéria, grafismos e recortes de arquivo. Pronta para montagem.",
-      modalInquire: "Consultar por esta obra via WhatsApp"
+      modalInquire: "Consultar"
     }
   },
   // -------------------------------------------------------------
@@ -1010,7 +1010,7 @@ const translations = {
       },
       sancolombano: {
         title: "San Colombano",
-        quote: "Mineralsedimente und die Stille des Flusses, die an den Ursprung erinnern."
+        quote: "Eine Rückkehr zu den Wurzeln, wo Geschichte zu Landschaft und Erbe wird."
       },
       araucaria: {
         title: "Araucaria",
@@ -1034,10 +1034,10 @@ const translations = {
       quote: "„Für mich ist Papier niemals nur ein Träger: Es ist der lebendige Körper der Erinnerung, der dem Vergessen widersteht.“",
       pillar1Title: "Materie & Textur",
       pillar1Desc: "Handgeschöpftes Baumwollpapier, Leinenfasern, Verbandmulle und im Atelier recycelter Pflanzenzellstoff.",
-      pillar2Title: "Stratigrafie",
-      pillar2Desc: "Übereinanderliegende Schichten aus Acryl, Erdpigmenten, Lasuren und eigens hergestellten Mineralölen.",
+      pillar2Title: "Materieller Prozess",
+      pillar2Desc: "Dialog zwischen Acrylmalerei und wiederverwendeten Papierfragmenten.",
       pillar3Title: "Lebendige Erinnerung",
-      pillar3Desc: "Ausschnitte historischer Korrespondenz, Überseebriefmarken und Flussspuren, die Entwurzelung neu deuten."
+      pillar3Desc: "Werkserien aus Briefkorrespondenzen, Briefmarken, wiederverwendeten und selbstgeschöpften Papieren. Fragmente mit Geschichte, die im Dialog die Vergangenheit in jedem Werk neu deuten."
     },
     statement: {
       tag: "• STATEMENT •",
@@ -1105,7 +1105,7 @@ const translations = {
       modalAuthenticityValue: "Von Bibi Lacoste handsigniertes Autorenzertifikat",
       modalPrice: "Wert:",
       modalDesc: "Handgefertigtes Originalwerk mit überlagerten Materialschichten, grafischen Elementen und Archivfragmenten. Bereit zur Rahmung.",
-      modalInquire: "Werk via WhatsApp anfragen"
+      modalInquire: "Anfragen"
     }
   }
 

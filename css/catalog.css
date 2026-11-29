@@ -695,24 +695,36 @@
       background: #D6A46A;
       color: #0E0B09;
       font-family: 'Cinzel', serif;
-      font-size: 0.64rem;
+      font-size: 0.72rem;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      font-weight: 600;
-      padding: 0.90rem 1.6rem;
+      font-weight: 700;
+      padding: 0.95rem 1.6rem;
       border-radius: 4px;
       cursor: pointer;
-      display: flex;
+      display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.55rem;
+      gap: 0.65rem;
       text-decoration: none;
-      transition: all 0.3s;
+      transition: all 0.3s ease;
+    }
+
+    .modal-inquire-btn .modal-wa-icon {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+      fill: currentColor;
+      transition: transform 0.3s ease;
     }
 
     .modal-inquire-btn:hover {
       background: #E8BF8D;
       box-shadow: 0 0 25px rgba(214, 164, 106, 0.5);
+    }
+
+    .modal-inquire-btn:hover .modal-wa-icon {
+      transform: scale(1.10);
     }
 
     /* Footer */

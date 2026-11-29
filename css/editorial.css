@@ -559,6 +559,21 @@
       font-size: 1.5rem;
       color: #D6A46A;
       margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 30px;
+    }
+
+    .contact-card-icon svg {
+      width: 26px;
+      height: 26px;
+      fill: currentColor;
+      transition: transform 0.3s ease;
+    }
+
+    .contact-card:hover .contact-card-icon svg {
+      transform: scale(1.12);
     }
 
     .contact-card-title {

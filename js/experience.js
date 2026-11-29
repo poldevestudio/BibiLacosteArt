@@ -545,7 +545,7 @@
         title: "San Colombano",
         concept: "San Colombano",
         technique: "Acrílico & sedimentos • 2024",
-        quote: "Sedimentos minerales y silencio del río que evocan el origen.",
+        quote: "Un regreso a las raíces, donde la historia se vuelve paisaje y herencia.",
         type: "sancolombano",
         imgSrc: "assets/artworks/deckled/deckled_8.webp",
         pos: { x: 0.5, y: -2.5, z: -6.4 },

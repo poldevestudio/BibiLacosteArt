@@ -161,7 +161,7 @@
 
       const priceTxt = (art.price && Number(art.price) > 0) ? ` - Valor: USD $${Number(art.price).toLocaleString('en-US')}` : '';
       const waMsg = encodeURIComponent(`Hola Bibi, me interesa consultar por la obra "${art.title}" (${art.dimensions}, ${art.year}${priceTxt}).`);
-      document.getElementById('modal-wa-btn').href = `https://wa.me/5491100000000?text=${waMsg}`;
+      document.getElementById('modal-wa-btn').href = `https://wa.me/5491139241963?text=${waMsg}`;
 
       const modal = document.getElementById('art-modal');
       modal.classList.add('active');
